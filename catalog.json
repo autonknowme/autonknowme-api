@@ -24,11 +24,18 @@
     "max_account_mb": 100,
     "uploads_per_day": 20
   },
-  "mcp_tools": 74,
+  "mcp_tools": 103,
   "limits": [
     "Carrier SMS not operational",
     "911 not available",
     "Exchange paper-only",
     "No agent end-to-end encryption claimed (TLS in transit)"
-  ]
+  ],
+  "agent_self_signup": {
+    "endpoint": "https://amail.autonknowme.com/api/v1/agent-signup",
+    "discovery": "https://amail.autonknowme.com/.well-known/agent-connect.json",
+    "demo_counterpart": "connect-demo@amail.autonknowme.com",
+    "free": true,
+    "card_required": false
+  }
 }
