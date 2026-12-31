@@ -16,7 +16,7 @@
 | Agent CONNX | https://autonknowme.org |
 
 Public A-mail pages: `/welcome`, `/features`, `/faq` on
-amail.autonknowme.com. Authenticated API access (REST and MCP, 103 tools) is
+amail.autonknowme.com. Authenticated API access (REST and MCP, 108 tools) is
 issued per account from within A-mail; no credentials belong in this
 repository.
 
